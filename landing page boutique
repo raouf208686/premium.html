@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Création | Votre Devis en 1 Clic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4a373;
+            --dark: #1a0510;
+            --cream: #fffafb;
+            --soft-pink: #fceef2;
+            --text-gray: #555;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cream);
+            color: var(--dark);
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header / Hero Section --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: linear-gradient(rgba(26, 5, 16, 0.7), rgba(26, 5, 16, 0.7)), 
+                        url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80') center/cover;
+            color: white;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(40px, 8vw, 70px);
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+
+        .hero p {
+            font-size: clamp(16px, 4vw, 20px);
+            max-width: 600px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .cta-button {
+            background-color: var(--gold);
+            color: var(--dark);
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            background-color: white;
+        }
+
+        /* --- Services / Avantages --- */
+        .section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 35px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 30px;
+            border: 1px solid var(--soft-pink);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .darja-badge {
+            display: inline-block;
+            background: var(--soft-pink);
+            color: var(--dark);
+            padding: 4px 12px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        /* --- Explication Détillée --- */
+        .explanation {
+            background: var(--dark);
+            color: white;
+            padding: 80px 20px;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 40px;
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .step-num {
+            font-size: 60px;
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--gold);
+            margin-right: 30px;
+            font-weight: 700;
+            opacity: 0.5;
+        }
+
+        .step-text h4 {
+            margin: 0;
+            font-size: 20px;
+            color: var(--gold);
+        }
+
+        /* --- Footer --- */
+        footer {
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 768px) {
+            .step { flex-direction: column; text-align: center; }
+            .step-num { margin-right: 0; margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <p style="text-transform: uppercase; font-weight: 700;">Bienvenue chez Lovart Studio</p>
+        <h1>L'art de créer <br> sans stress.</h1>
+        <p>Composez votre projet idéal, obtenez votre devis direct et commandez via WhatsApp. <br>
+           <b>Imaginez, Personnalisez... Khali l'baqi 3lina !</b></p>
+        <a href="#details" class="cta-button">Découvrir l'Atelier</a>
+    </section>
+
+    <section class="section" id="details">
+        <h2 class="section-title">Pourquoi nous choisir ?</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="darja-badge">MAFIHACH "PRIX EN PRIVÉ"</span>
+                <h3>Transparence Totale</h3>
+                <p>Pas besoin de nous appeler pour connaître les prix. Tout est affiché en direct selon vos choix.</p>
+            </div>
+            <div class="card">
+                <span class="darja-badge">KOLCHI 3LA HSABEK</span>
+                <h3>Sur-Mesure</h3>
+                <p>Nombre de parts, étages, finitions... Vous contrôlez chaque détail de votre création.</p>
+            </div>
+            <div class="card">
+                <span class="darja-badge">SAHLA MAHLA</span>
+                <h3>Rapidité WhatsApp</h3>
+                <p>Une fois fini, envoyez votre fiche technique en un clic. On s'occupe de la validation immédiate.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="explanation">
+        <div class="section" style="max-width: 100%;">
+            <h2 class="section-title" style="color: white;">Comment ça marche ?</h2>
+            
+            <div class="step">
+                <div class="step-num">01</div>
+                <div class="step-text">
+                    <h4>Bda b'la base (Les Bases)</h4>
+                    <p>Entrez le nombre de parts ou d'unités dont vous avez besoin. C'est le point de départ de votre devis.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-num">02</div>
+                <div class="step-text">
+                    <h4>Zid chwiya zine (Personnalisation)</h4>
+                    <p>Sélectionnez vos options : Premium, Classique, ou suppléments. Le prix s'ajuste tout seul sous vos yeux.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-num">03</div>
+                <div class="step-text">
+                    <h4>Fixi la date (Planification)</h4>
+                    <p>Choisissez la date de votre événement pour que l'on puisse bloquer notre agenda pour vous.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-num">04</div>
+                <div class="step-text">
+                    <h4>Ab3at f'WhatsApp (Validation)</h4>
+                    <p>Cliquez sur commander. Nous recevons un message détaillé avec tous vos choix. <b>C'est simple, c'est moderne !</b></p>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px;">
+                <a href="TON_LIEN_VERS_L_APP_CONFIGURATEUR" class="cta-button">Accéder au Configurateur 🚀</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        DESIGNED BY RAOUF STUDIO | © 2026 LOVART ALGERIE
+    </footer>
+
+</body>
+</html>
